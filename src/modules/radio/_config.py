@@ -1,0 +1,117 @@
+
+from enum import Enum
+
+class Strobe(Enum):
+    SRES = 0x30
+    SFSTXON = 0x31
+    SXOFF = 0x32
+    SCAL = 0x33
+    SRX = 0x34
+    STX = 0x35
+    SIDLE = 0x36
+    SWOR = 0x38
+    SPWD = 0x39
+    SFRX = 0x3A
+    SFTX = 0x3B
+    SWORRST = 0x3C
+    SNOP = 0x3D
+
+class Register(Enum):
+    IOCFG2 = 0x00
+    IOCFG1 = 0x01
+    IOCFG0 = 0x02
+    FIFOTHR = 0x03
+    SYNC1 = 0x04
+    SYNC0 = 0x05
+    PKTLEN = 0x06
+    PKTCTRL1 = 0x07
+    PKTCTRL0 = 0x08
+    ADDR = 0x09
+    CHANNR = 0x0A
+    FSCTRL1 = 0x0B
+    FSCTRL0 = 0x0C
+    FREQ2 = 0x0D
+    FREQ1 = 0x0E
+    FREQ0 = 0x0F
+    MDMCFG4 = 0x10
+    MDMCFG3 = 0x11
+    MDMCFG2 = 0x12
+    MDMCFG1 = 0x13
+    MDMCFG0 = 0x14
+    DEVIATN = 0x15
+    MCSM2 = 0x16
+    MCSM1 = 0x17
+    MCSM0 = 0x18
+    FOCCFG = 0x19
+    BSCFG = 0x1A
+    AGCCTRL2 = 0x1B
+    AGCCTRL1 = 0x1C
+    AGCCTRL0 = 0x1D
+    WOREVT1 = 0x1E
+    WOREVT0 = 0x1F
+    WORCTRL = 0x20
+    FREND1 = 0x21
+    FREND0 = 0x22
+    FSCAL3 = 0x23
+    FSCAL2 = 0x24
+    FSCAL1 = 0x25
+    FSCAL0 = 0x26
+    RCCTRL1 = 0x27
+    RCCTRL0 = 0x28
+    FSTEST = 0x29
+    PTEST = 0x2A
+    AGCTEST = 0x2B
+    TEST2 = 0x2C
+    TEST1 = 0x2D
+    TEST0 = 0x2E
+    PARTNUM = 0x30
+    VERSION = 0x31
+    FREQEST = 0x32
+    LQI = 0x33
+    RSSI = 0x34
+    MARCSTATE = 0x35
+    WORTIME1 = 0x36
+    WORTIME0 = 0x37
+    PKTSTATUS = 0x38
+    VCO_VC_DAC = 0x39
+    TXBYTES = 0x3A
+    RXBYTES = 0x3B
+    RCCTRL1_STATUS = 0x3C
+    RCCTRL0_STATUS = 0x3D
+
+class Address(Enum):
+    PATABLE = 0x3E
+    FIFO = 0x3F
+    READ_BYTE = 0x80
+    READ_BURST = 0xC0
+    WRITE_BYTE = 0x00
+    WRITE_BURST = 0x40
+
+CRYSTAL_FREQ = 26e6
+
+class Config(Enum):
+    IOCFG2 = 0x0D
+    IOCFG1 = 0x2E
+    IOCFG0 = 0x0E
+    PKTLEN = 0xFF
+    PKTCTRL1 = 0x04
+    PKTCTRL0 = 0x00
+    FSCTRL1 = 0x06
+    FREQ2 = 0x00
+    FREQ1 = 0x00
+    FREQ0 = 0x00
+    MDMCFG4 = 0xC8
+    MDMCFG3 = 0x93
+    MDMCFG2 = 0x32
+    DEVIATN = 0x15
+    MCSM1 = 0x30
+    MCSM0 = 0x18
+    FOCCFG = 0x16
+    BSCFG = 0x6C
+    AGCCTRL2 = 0x07
+    AGCCTRL1 = 0x40
+    AGCCTRL0 = 0x91
+
+class Frequency(Enum):
+    Hz433 = (0x10, 0xB1, 0x3B)
+    Hz315 = (0x0C, 0x1D, 0x89)
